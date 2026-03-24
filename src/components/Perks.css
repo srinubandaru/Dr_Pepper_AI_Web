@@ -1,0 +1,45 @@
+#perks-section { padding: var(--spacing-xxl) 0; }
+.perks-container {
+  text-align: center;
+  padding: 6rem 2rem;
+  background: linear-gradient(to bottom right, rgba(113, 27, 34, 0.3), rgba(0,0,0,0.6));
+  border: 1px solid rgba(113, 27, 34, 0.4);
+  box-shadow: inset 0 0 50px rgba(0,0,0,0.8);
+}
+.perks-content { max-width: 700px; margin: 0 auto; }
+.perks-title { font-size: 4.5rem; margin-bottom: 1rem; color: var(--color-white); }
+.perks-desc { font-size: 1.25rem; margin-bottom: 3rem; color: rgba(255,255,255,0.8); line-height: 1.6; }
+
+.perks-form {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.perks-input {
+  flex: 1;
+  max-width: 400px;
+  padding: 1.25rem 1.75rem;
+  border-radius: 999px;
+  border: 2px solid rgba(255,255,255,0.1);
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.perks-input:focus {
+  border-color: var(--color-primary);
+  background: rgba(0,0,0,0.8);
+}
+
+.perks-legal { opacity: 0.6; color: var(--color-white); }
+
+@media (max-width: 768px) {
+  .perks-form { flex-direction: column; }
+  .perks-input { max-width: 100%; }
+  .perks-title { font-size: 3rem; }
+  .perks-container { padding: 3rem 1.5rem; }
+}
