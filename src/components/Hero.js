@@ -14,7 +14,7 @@ export function initHero(element) {
       </div>
       <div class="hero-visual">
         <div class="hero-can-wrapper">
-          <img src="/images/hero_can.png" alt="Dr Pepper Zero Sugar" class="hero-can" />
+          <img src="./images/hero_can.png" alt="Dr Pepper Zero Sugar" class="hero-can" />
         </div>
       </div>
     </div>

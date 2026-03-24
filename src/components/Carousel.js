@@ -11,7 +11,7 @@ export function initCarousel(element) {
           
           <div class="product-card glass">
             <div class="product-image-container">
-              <img src="/images/core_can.png" alt="Dr Pepper Original" class="product-image" />
+              <img src="./images/core_can.png" alt="Dr Pepper Original" class="product-image" />
             </div>
             <div class="product-details">
               <h3>Original</h3>
@@ -22,7 +22,7 @@ export function initCarousel(element) {
           
           <div class="product-card glass">
             <div class="product-image-container">
-              <img src="/images/hero_can.png" alt="Dr Pepper Zero Sugar" class="product-image" />
+              <img src="./images/hero_can.png" alt="Dr Pepper Zero Sugar" class="product-image" />
             </div>
             <div class="product-details">
               <h3>Zero Sugar</h3>
@@ -33,7 +33,7 @@ export function initCarousel(element) {
 
           <div class="product-card glass">
             <div class="product-image-container">
-              <img src="/images/core_can.png" alt="Dr Pepper Cherry" class="product-image" style="filter: hue-rotate(-20deg);" />
+              <img src="./images/core_can.png" alt="Dr Pepper Cherry" class="product-image" style="filter: hue-rotate(-20deg);" />
             </div>
             <div class="product-details">
               <h3>Cherry</h3>
@@ -44,7 +44,7 @@ export function initCarousel(element) {
           
            <div class="product-card glass">
             <div class="product-image-container">
-              <img src="/images/core_can.png" alt="Strawberries & Cream" class="product-image" style="filter: hue-rotate(280deg);" />
+              <img src="./images/core_can.png" alt="Strawberries & Cream" class="product-image" style="filter: hue-rotate(280deg);" />
             </div>
             <div class="product-details">
               <h3>Strawberries & Cream</h3>
